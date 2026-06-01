@@ -5,4 +5,5 @@
 .cabecalho{
     background-color: bisque;
     display: flex;
+    align-content: center;
 }
