@@ -11,12 +11,12 @@
 <p>Este HTML foi carregado com o Flask</p>
 </header>
 <!--Vamos exibir uma variavel vinda do python-->
-<h2>{{mensagem}}</h2>
+<h2 class="cabecalho">{{mensagem}}</h2>
 
 <!--Exemplo de uma lista do backend-->
-<ul>
+<ul class="navegacao">
     {% for item in lista_exemplo %}
-    <li>{{ item }}</li>
+    <li><a href="#">{{ item }}</a> </li>
     {% endfor %}
 </ul>
 
