@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask é Susse!</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header>
+<h1>Olá, falsk!</h1>
+<p>Este HTML foi carregado com o Flask</p>
+</header>
+<!--Vamos exibir uma variavel vinda do python-->
+<h2>{{mensagem}}</h2>
+
+<!--Exemplo de uma lista do backend-->
+<ul>
+    {% for item in lista_exemplo %}
+    <li>{{ item }}</li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
